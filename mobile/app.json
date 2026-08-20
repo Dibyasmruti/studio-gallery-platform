@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "StudioGallery",
+    "slug": "studio-gallery-mobile",
+    "version": "1.0.0",
+    "sdkVersion": "49.0.0",
+    "platforms": ["ios", "android", "web"],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "updates": { "fallbackToCacheTimeout": 0 },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "package": "com.studiogallery.mobile" },
+    "web": { "favicon": "./assets/favicon.png" }
+  }
+}
