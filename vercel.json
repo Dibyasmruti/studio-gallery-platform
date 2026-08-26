@@ -23,7 +23,7 @@
     },
     {
       "src": "/(.*)",
-      "dest": "/web/dist/$1"
+      "dest": "/index.html"
     }
   ]
 }
